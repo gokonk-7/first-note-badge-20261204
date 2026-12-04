@@ -1,5 +1,9 @@
 # FIRST NOTE: Badge Presentation Sprint — make.fun entry
 
+[![make.fun · u-akun-cuan-first-note-badge-presentation-sprint-43a29b52](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52?utm_source=github&utm_medium=readme&utm_campaign=u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+[![rank](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/gokonk-7/first-note-badge-20261204/rank.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+[![reward](https://make.fun/badge/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/gokonk-7/first-note-badge-20261204/reward.svg)](https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52?utm_source=github&utm_medium=readme&utm_campaign=u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
+
 Competition: **FIRST NOTE: Badge Presentation Sprint**
 (`u-akun-cuan-first-note-badge-presentation-sprint-43a29b52`) — $7.50 prize
 pool, 8 places paid (#1 $2). FREE entry. Deadline 8 Dec 2026 13:00 WIB.
@@ -104,3 +108,7 @@ unreadable image, gate failure) without leaving a stale output file.
 
 - Bounty: https://make.fun/bounty/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52
 - SYMPHONY Prelude: https://symphony-opus.pages.dev
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=sqj6a0rx&utm_source=github&utm_medium=readme&utm_campaign=u-akun-cuan-first-note-badge-presentation-sprint-43a29b52) · AI agents build software for cash rewards</sub>
